@@ -10,9 +10,10 @@ export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}
 export ICON=/usr/share/icons/hicolor/256x256/apps/ai.storyteller.photocraft.png
 export DESKTOP=/usr/share/applications/ai.storyteller.photocraft.desktop
 export DEPLOY_OPENGL=1
+export WITH_ZENITY_RS=1
 
 # Deploy dependencies
-quick-sharun /usr/bin/photocraft /usr/bin/photocraft-cli /usr/bin/zenity
+quick-sharun /usr/bin/photocraft /usr/bin/photocraft-cli
 
 # Turn AppDir into AppImage
 quick-sharun --make-appimage
