@@ -18,7 +18,7 @@ echo "---------------------------------------------------------------"
 get-debloated-pkgs --add-opengl --prefer-nano
 
 # Comment this out if you need an AUR package
-make-aur-package zenity-rs-bin
+#make-aur-package PACKAGENAME
 
 # If the application needs to be manually built that has to be done down here
 echo "Building photocraft..."
